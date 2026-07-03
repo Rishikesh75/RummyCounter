@@ -6,17 +6,20 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5B7C539C2FF800DB001A72CA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5B7C53982FF800DB001A72CA /* Assets.xcassets */; };
+		5B7C539D2FF800DB001A72CA /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 5B7C538E2FF800DB001A72CA /* README.md */; };
+		5B7C539E2FF800DB001A72CA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B7C53992FF800DB001A72CA /* ContentView.swift */; };
+		5B7C539F2FF800DB001A72CA /* RummyCounterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B7C539A2FF800DB001A72CA /* RummyCounterApp.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		5B7C535F2FF7F807001A72CA /* RummyCounter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RummyCounter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B7C538E2FF800DB001A72CA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		5B7C53982FF800DB001A72CA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5B7C53992FF800DB001A72CA /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5B7C539A2FF800DB001A72CA /* RummyCounterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RummyCounterApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		5B7C53612FF7F807001A72CA /* RummyCounter */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = RummyCounter;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		5B7C535C2FF7F807001A72CA /* Frameworks */ = {
@@ -32,7 +35,8 @@
 		5B7C53562FF7F807001A72CA = {
 			isa = PBXGroup;
 			children = (
-				5B7C53612FF7F807001A72CA /* RummyCounter */,
+				5B7C538E2FF800DB001A72CA /* README.md */,
+				5B7C539B2FF800DB001A72CA /* RummyCounter */,
 				5B7C53602FF7F807001A72CA /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +47,88 @@
 				5B7C535F2FF7F807001A72CA /* RummyCounter.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		5B7C538F2FF800DB001A72CA /* App */ = {
+			isa = PBXGroup;
+			children = (
+				5B7C539A2FF800DB001A72CA /* RummyCounterApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		5B7C53902FF800DB001A72CA /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		5B7C53912FF800DB001A72CA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5B7C53922FF800DB001A72CA /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		5B7C53932FF800DB001A72CA /* Resoruces */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resoruces;
+			sourceTree = "<group>";
+		};
+		5B7C53942FF800DB001A72CA /* Services */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		5B7C53952FF800DB001A72CA /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		5B7C53962FF800DB001A72CA /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		5B7C53972FF800DB001A72CA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5B7C53992FF800DB001A72CA /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5B7C539B2FF800DB001A72CA /* RummyCounter */ = {
+			isa = PBXGroup;
+			children = (
+				5B7C538F2FF800DB001A72CA /* App */,
+				5B7C53902FF800DB001A72CA /* Extension */,
+				5B7C53912FF800DB001A72CA /* Models */,
+				5B7C53922FF800DB001A72CA /* Repositories */,
+				5B7C53932FF800DB001A72CA /* Resoruces */,
+				5B7C53942FF800DB001A72CA /* Services */,
+				5B7C53952FF800DB001A72CA /* Utils */,
+				5B7C53962FF800DB001A72CA /* ViewModels */,
+				5B7C53972FF800DB001A72CA /* Views */,
+				5B7C53982FF800DB001A72CA /* Assets.xcassets */,
+			);
+			path = RummyCounter;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +145,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				5B7C53612FF7F807001A72CA /* RummyCounter */,
 			);
 			name = RummyCounter;
 			packageProductDependencies = (
@@ -109,6 +192,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5B7C539C2FF800DB001A72CA /* Assets.xcassets in Resources */,
+				5B7C539D2FF800DB001A72CA /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +204,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5B7C539E2FF800DB001A72CA /* ContentView.swift in Sources */,
+				5B7C539F2FF800DB001A72CA /* RummyCounterApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
