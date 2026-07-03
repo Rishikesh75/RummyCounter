@@ -9,7 +9,6 @@
 /* Begin PBXBuildFile section */
 		5B7C539C2FF800DB001A72CA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5B7C53982FF800DB001A72CA /* Assets.xcassets */; };
 		5B7C539D2FF800DB001A72CA /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 5B7C538E2FF800DB001A72CA /* README.md */; };
-		5B7C539E2FF800DB001A72CA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B7C53992FF800DB001A72CA /* ContentView.swift */; };
 		5B7C539F2FF800DB001A72CA /* RummyCounterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B7C539A2FF800DB001A72CA /* RummyCounterApp.swift */; };
 		5B7C53A52FF8095C001A72CA /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B7C53A02FF80726001A72CA /* HomeView.swift */; };
 		5B7C53A92FF80D8F001A72CA /* GameSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B7C53A82FF80D8F001A72CA /* GameSetupView.swift */; };
@@ -20,7 +19,6 @@
 		5B7C535F2FF7F807001A72CA /* RummyCounter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RummyCounter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5B7C538E2FF800DB001A72CA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		5B7C53982FF800DB001A72CA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		5B7C53992FF800DB001A72CA /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		5B7C539A2FF800DB001A72CA /* RummyCounterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RummyCounterApp.swift; sourceTree = "<group>"; };
 		5B7C53A02FF80726001A72CA /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		5B7C53A82FF80D8F001A72CA /* GameSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSetupView.swift; sourceTree = "<group>"; };
@@ -116,7 +114,6 @@
 			isa = PBXGroup;
 			children = (
 				5B7C53A02FF80726001A72CA /* HomeView.swift */,
-				5B7C53992FF800DB001A72CA /* ContentView.swift */,
 				5B7C53A82FF80D8F001A72CA /* GameSetupView.swift */,
 				5B7C53AA2FF810AC001A72CA /* ActiveGameView.swift */,
 			);
@@ -215,7 +212,6 @@
 			files = (
 				5B7C53A92FF80D8F001A72CA /* GameSetupView.swift in Sources */,
 				5B7C53A52FF8095C001A72CA /* HomeView.swift in Sources */,
-				5B7C539E2FF800DB001A72CA /* ContentView.swift in Sources */,
 				5B7C539F2FF800DB001A72CA /* RummyCounterApp.swift in Sources */,
 				5B7C53AB2FF810AC001A72CA /* ActiveGameView.swift in Sources */,
 			);
