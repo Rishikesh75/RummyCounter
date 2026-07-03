@@ -7,15 +7,19 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		3153397343953E33F9F50EDE /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A42B526E26904C932757A0EB /* GameViewModel.swift */; };
 		5B7C539C2FF800DB001A72CA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5B7C53982FF800DB001A72CA /* Assets.xcassets */; };
 		5B7C539D2FF800DB001A72CA /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 5B7C538E2FF800DB001A72CA /* README.md */; };
 		5B7C539F2FF800DB001A72CA /* RummyCounterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B7C539A2FF800DB001A72CA /* RummyCounterApp.swift */; };
 		5B7C53A52FF8095C001A72CA /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B7C53A02FF80726001A72CA /* HomeView.swift */; };
 		5B7C53A92FF80D8F001A72CA /* GameSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B7C53A82FF80D8F001A72CA /* GameSetupView.swift */; };
 		5B7C53AB2FF810AC001A72CA /* ActiveGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B7C53AA2FF810AC001A72CA /* ActiveGameView.swift */; };
+		5B7C53B22FF815CF001A72CA /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B7C53B12FF815CF001A72CA /* Player.swift */; };
+		911A34F153CD3B2434CFBA53 /* Game.swift in Sources */ = {isa = PBXBuildFile; fileRef = 583FF4F00485D94E9B8512DA /* Game.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		583FF4F00485D94E9B8512DA /* Game.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; lastKnownFileType = sourcecode.swift; name = Game.swift; path = Game.swift; sourceTree = "<group>"; };
 		5B7C535F2FF7F807001A72CA /* RummyCounter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RummyCounter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5B7C538E2FF800DB001A72CA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		5B7C53982FF800DB001A72CA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -23,6 +27,8 @@
 		5B7C53A02FF80726001A72CA /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		5B7C53A82FF80D8F001A72CA /* GameSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSetupView.swift; sourceTree = "<group>"; };
 		5B7C53AA2FF810AC001A72CA /* ActiveGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveGameView.swift; sourceTree = "<group>"; };
+		5B7C53B12FF815CF001A72CA /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		A42B526E26904C932757A0EB /* GameViewModel.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; lastKnownFileType = sourcecode.swift; name = GameViewModel.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -71,6 +77,8 @@
 		5B7C53912FF800DB001A72CA /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				5B7C53B12FF815CF001A72CA /* Player.swift */,
+				583FF4F00485D94E9B8512DA /* Game.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -106,6 +114,7 @@
 		5B7C53962FF800DB001A72CA /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
+				A42B526E26904C932757A0EB /* GameViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -213,7 +222,10 @@
 				5B7C53A92FF80D8F001A72CA /* GameSetupView.swift in Sources */,
 				5B7C53A52FF8095C001A72CA /* HomeView.swift in Sources */,
 				5B7C539F2FF800DB001A72CA /* RummyCounterApp.swift in Sources */,
+				5B7C53B22FF815CF001A72CA /* Player.swift in Sources */,
 				5B7C53AB2FF810AC001A72CA /* ActiveGameView.swift in Sources */,
+				911A34F153CD3B2434CFBA53 /* Game.swift in Sources */,
+				3153397343953E33F9F50EDE /* GameViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
